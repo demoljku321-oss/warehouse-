@@ -975,7 +975,7 @@ public function adminInternalCustomers()
     $adminemail = $r->email;
     $adminpassword = $r->password;
 
-    if ($adminemail == "wms@gmail.com" && $adminpassword == "wms@123") {
+    if ($adminemail == "wms@gmail.com" && $adminpassword == "wms@1234") {
 
         $r->session()->regenerate();
 
